@@ -17,8 +17,9 @@ body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Georgia,"T
 header{background:#183b52;color:white;padding:3rem 1.25rem 2.5rem;text-align:center}
 header h1{font-size:clamp(2.2rem,6vw,3.4rem);margin:0 0 .4rem}
 header p{max-width:780px;margin:.5rem auto 0;color:#e1edf4}
-header .email-link{display:block;margin:.65rem auto 0;color:#e1edf4;font-weight:bold;text-decoration:underline}
-main{max-width:920px;margin:2rem auto;padding:0 1rem 3rem}
+.email-link{display:block;width:max-content;margin:.65rem auto 0;color:var(--accent);font-weight:bold;text-decoration:underline}
+.email-row{text-align:center;margin:1rem auto 0}
+main{max-width:920px;margin:1rem auto 0;padding:0 1rem 3rem}
 .program-note{margin:1.5rem 0;color:var(--muted)}
 .work{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.2rem 1.4rem;margin:1rem 0;box-shadow:0 2px 8px #162c3a0a}
 .work.completed{background:#ffff00}
@@ -43,8 +44,8 @@ a{overflow-wrap:anywhere}
 <header>
 <h1>My Works</h1>
 <p>This is designed as a central location to access my published works, of any nature. It specifically is not intended to provide detailed information on each item, simply to provide quick access to the specific pages of each.</p>
-<a class="email-link" href="mailto:jeff.mayes@gmail.com">Email Me</a>
 </header>
+<div class="email-row"><a class="email-link" href="mailto:jeff.mayes@gmail.com">Email Me</a></div>
 <main>
 <p class="program-note">All of my programs are designed to be Windows® stand-alone programs.</p>
 
