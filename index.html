@@ -1,182 +1,341 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Works | Jeff Mayes</title>
-<meta name="description" content="Explore Jeff Mayes' published works: independent software, games, philosophy, creative writing, and original projects.">
-<link rel="canonical" href="https://jeffmayes-jpg.github.io/My-Works/">
-<meta property="og:title" content="My Works | Jeff Mayes">
-<meta property="og:description" content="A central collection of Jeff Mayes' published works, including software, games, philosophy, creative writing, and original projects.">
-<meta property="og:url" content="https://jeffmayes-jpg.github.io/My-Works/">
-<meta property="og:type" content="website">
-<style>
-:root{color-scheme:light;--ink:#202a35;--muted:#526273;--accent:#245b7a;--paper:#f5f7fa;--card:#fff;--line:#dce3ea}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Georgia,"Times New Roman",serif}
-header{background:#183b52;color:white;padding:3rem 1.25rem 2.5rem;text-align:center}
-header h1{font-size:clamp(2.2rem,6vw,3.4rem);margin:0 0 .4rem}
-header p{max-width:780px;margin:.5rem auto 0;color:#e1edf4}
-.email-link{display:block;width:max-content;margin:.65rem auto 0;color:var(--accent);font-weight:bold;text-decoration:underline}
-.email-row{text-align:center;margin:1rem auto 0}
-main{max-width:920px;margin:1rem auto 0;padding:0 1rem 3rem}
-.program-note{margin:1.5rem 0;color:var(--muted)}
-.work{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.2rem 1.4rem;margin:1rem 0;box-shadow:0 2px 8px #162c3a0a}
-.work.completed{background:#ffff00}
-.work h2{font-size:1.35rem;margin:0 0 .35rem}
-.work h2 a,.version h3 a{color:var(--accent);text-decoration:none}
-.work h2 a:hover,.version h3 a:hover{text-decoration:underline}
-.work p{margin:.35rem 0}
-.status{display:inline-block;font:600 .78rem/1.4 Arial,sans-serif;color:#4c5661;background:#edf1f5;border-radius:20px;padding:.22rem .6rem;margin-left:.4rem;vertical-align:middle}
-.versions{margin:.9rem 0 0 1.5rem;padding-left:1rem}
-.version{margin:.9rem 0}
-.version-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.4rem;margin:1rem 0;box-shadow:0 2px 8px #162c3a0a}
-.version-card h3{font-size:1.08rem;margin:0 0 .2rem}
-.version-card p{margin:.25rem 0}
-.version h3{font-size:1.08rem;margin:0 0 .2rem}
-.version p{margin:.25rem 0}
-.features{margin:.65rem 0 .65rem 1.25rem;padding-left:1rem}
-.features li{margin:.25rem 0}
-.subworks{margin:.65rem 0 0 1.25rem}
-.subworks li{margin:.25rem 0}
-footer{text-align:center;color:var(--muted);padding:1.5rem;font-size:.95rem}
-a{overflow-wrap:anywhere}
-a:link,a:visited,a:hover,a:active{color:blue !important}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Works — HTML Test</title>
+  <style>
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.5;
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #222;
+      background: #fff;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 0.25em;
+    }
+
+    .normal {
+      text-align: left-aligned;
+      margin-bottom: 0.25em;
+      font-weight: bold;
+    }
+
+    .intro {
+      text-align: center;
+      color: #f5f5f5;
+      margin-bottom: 2em;
+    }
+
+    .start {
+      border: 1px solid #c9a227;
+      border-radius: 12px;
+      background: #36454f;
+      color: #f5f5f5;
+      padding: 12px 18px;
+      margin: 18px 0 6px;
+      font-weight: bold;
+    }
+
+    .writing {
+      border: 1px solid #c9a227;
+      border-radius: 12px;
+      background: #e685ff;
+      padding: 12px 18px;
+      margin: 18px 0 6px;
+    }
+
+    .project {
+      border: 1px solid #c9a227;
+      border-radius: 12px;
+      background: #ffff00;
+      padding: 12px 18px;
+      margin: 18px 0 6px;
+    }
+
+    .version {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background: #fff;
+      padding: 10px 18px;
+      margin: 0 0 18px 18px;
+    }
+
+    .working {
+      border: 1px solid #c9a227;
+      border-radius: 12px;
+      background: #ffffff;
+      padding: 12px 18px;
+      margin: 18px 0 6px;
+    }
+
+    .music {
+      border: 1px solid #87cefa;
+      border-radius: 12px;
+      background: #ffff00;
+      padding: 12px 18px;
+      margin: 18px 0 6px;
+    }
+
+    a {
+      color: #0645ad;
+      text-decoration: underline;
+    }
+
+    a:hover {
+      color: #551a8b;
+    }
+  </style>
 </head>
+
 <body>
-<header>
-<h1>My Works</h1>
-<p>This is designed as a central location to access my published works, of any nature. It specifically is not intended to provide detailed information on each item, simply to provide quick access to the specific pages of each.</p>
-</header>
-<div class="email-row"><a class="email-link" href="mailto:jeff.mayes@gmail.com">Email Me</a></div>
-<main>
-<p class="program-note">All of my programs are designed to be Windows® stand-alone programs.</p>
-
-<section class="work completed">
-<h2><a href="https://jeffmayes-jpg.github.io/Personal-Deism/">Personal Deism</a></h2>
-<p>A philosophical worldview that affirms an intentional, good Divine reality while leaving individuals free to pursue truth through reason, spiritual insight, and personal reflection. It holds that persons possess intrinsic worth, that sentient beings deserve fundamental freedoms, and that the purpose of personal existence is moral growth.</p>
-</section>
-
-<section class="work completed">
-<h2><a href="https://jeffmayes-jpg.github.io/Babel/">Babel</a></h2>
-<p>A multilingual text-to-speech application.</p>
-<p>Babel supports speech in English, French, Spanish, and Khmer.</p>
-<p>But Babel is more than simply a text-to-speech program. It includes a language-learning curriculum organized by grade level and category, making it useful for building vocabulary and practicing words and phrases.</p>
-<p>And you're not limited to the words that come with Babel — you can add your own words and phrases to the program.</p>
-<div class="versions"><div class="version">
-<h3>Babel 2.0.0</h3>
-<p>Added a new screen to allow translation to/from multiple languages (not simply the four) with an internet connection.</p>
+  <div class="start">
+  <h1>My Works</h1>
+  <p class="intro">
+This is designed as a central location to access my published works, of any nature. It specifically is not intended to provide detailed information on each item, simply to provide quick access to the specific pages of each.</p>
 </div>
-<div class="version">
-<h3><a href="https://jeffmayes-jpg.github.io/Babel/">Babel 2.0.1</a></h3>
-<p>Fixed adding words or phrases.</p>
-</div></div>
-</section>
 
-<section class="work completed">
-<h2><a href="https://jeffmayes-jpg.github.io/BirthPersonaReport">BirthPersonaReport</a></h2>
-<p>Birth Persona Report is a Windows® desktop application built with VB.NET, WinForms, and .NET 10. It brings several traditional and interpretive systems together in a tabbed, person-specific report.</p>
-</section>
+<p style="text-align: center;"><h1><a href="https://mail.google.com/mail/?view=cm&fs=1&to=jeff.mayes@gmail.com&su=My%20Works">Email me</a></h1></p>
 
-<section class="work">
-<h2>Clinic CaseManager <span class="status">In progress</span></h2>
-<p>A Windows multi-user desktop application for organizing clinic operations and case-related workflows across multiple clinics and providers.</p>
-<p>Built with VB.NET Windows Forms, Clinic CaseManager provides a framework for managing clinic and provider information, users, patient information, cases, involved parties, and billing-related workflows. Patient and case records are not yet persisted; implementation of record storage remains in progress.</p>
-<p><strong>Key Features</strong></p>
-<ul class="features">
-<li><strong>Multi-Clinic Management:</strong> Supports multiple clinics and providers, with clinic-specific access.</li>
-<li><strong>User Access Control:</strong> Provides Administrator, Supervisor, Staff, and Read-Only access levels.</li>
-<li><strong>Patient and Case Records:</strong> Patient and case information is represented in the application, but persistent storage has not yet been implemented.</li>
-<li><strong>Data Security:</strong> Employs AES-256-GCM encryption and Windows DPAPI-protected encryption keys.</li>
-<li><strong>Audit Trail:</strong> Provides an encrypted, sentence-form record of significant activity.</li>
-<li><strong>Record Persistence:</strong> Patient-record and case-record persistence, including related save and integrity safeguards, remains to be implemented.</li>
-<li><strong>Deployment Design:</strong> Intended to support shared-network and independent local installations.</li>
-<li><strong>Concurrent Access:</strong> Multi-user workflows are part of the design; data-level concurrency protection depends on the future persistence implementation.</li>
-<li><strong>Scheduling:</strong> Built-in integrated scheduling is per provider, not clinic, and is accessible per case.</li>
-</ul>
-<p>Clinic CaseManager is an in-progress application framework. Its patient and case records are not yet saved to persistent storage.</p>
-<p><em>Much more than a simple database.</em></p>
-</section>
+<p>All of my programs are designed to be Windows® stand-alone programs.</p>
 
-<section class="work completed">
-<h2><a href="https://jeffmayes-jpg.github.io/DPDR-Downloads/">DPDR Definitive Polyhedral Dice Roller</a></h2>
-<p>A program to simulate polyhedral dice-rolling.</p>
-</section>
+  <section>
+    <div class="writing">
+      <h1><a href="https://jeffmayes-jpg.github.io/Personal-Deism/">Professional Deism</a></h1>
+      <p style="normal" style="text-indent: 40 px hanging;">A philosophical worldview that affirms an intentional, good     Divine reality while leaving individuals free to pursue truth through reason, spiritual insight, and personal reflection. It holds that persons possess intrinsic worth, that sentient beings deserve fundamental freedoms, and that the purpose of personal existence is moral growth.</p>
+    <div>
+  </section>
 
-<section class="work completed">
-<h2><a href="https://github.com/jeffmayes-jpg/DragonSlot/releases/tag/v1.0.0">DragonSlot</a></h2>
-<p>A five-reel, dragon-themed virtual slot machine for Windows, featuring customizable payouts, animated bonus gameplay, fantasy artwork, and immersive audio.</p>
-</section>
+  <section>
+    <div class="project">
+      <h1>Babel</h1>
+      <p style="normal" style="text-indent: 40 px hanging;">A multilingual text-to-speech application.
+      Babel supports speech in:<br>
+      <span style="padding-left: 30px;"> English<br>
+      <span style="padding-left: 30px;">French<br>
+      <span style="padding-left: 30px;">Spanish<br>
+      <span style="padding-left: 30px;">Khmer<br><br>
+      But Babel is more than simply a text-to-speech program. It includes a language-learning curriculum organized by grade             level and category, making it useful for building vocabulary and practicing words and phrases.<br><br>
+And you're not limited to the words that come with Babel — you can add your own words and phrases to the program.<br><br>
+      <span style="padding-left: 30px;">Babel 2.0.0<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">Added a new screen to allow translation to/from multiple languages (not simply the four) with an internet connection.
+    <div class="version">
+      <a href="https://github.com/jeffmayes-jpg/Babel/releases/download/v2.0.1/Babel.exe">Babel 2.0.1</a>
+    </div>
+    <p style="normal"><span style="padding-left: 30px;"><span style="padding-left: 30px;">Fixed adding words and phrases.</p>
+    </div>
+  </section>
 
-<section class="work completed">
-<h2><a href="https://jeffmayes-jpg.github.io/MathBlend-Downloads/">MathBlend</a></h2>
-<p>An educational mathematical word-game, designed to teach and practice arithmetic through play.</p>
-<div class="versions">
-<div class="version"><h3>MathBlend v1.1.3</h3><p>Gameplay improvements, including an option for an expanded board.</p></div>
-<div class="version"><h3>MathBlend v1.1.5</h3><p>Added tile highlighting for blanks and tiles used while typing.</p><p>Added Save/Load capability to interrupt and resume games.</p></div>
-<div class="version"><h3>MathBlend v1.1.6</h3><p>Corrected player setup.</p><p>Updated equation-entry behavior.</p><p>Updated free-parenthesis behavior.</p></div>
-<div class="version"><h3>MathBlend v2.0.0</h3><p>Updated premium-square scoring so each square applies only on its first use.</p><p>Restored premium squares when a successful challenge reverses a play.</p><p>Corrected parenthesis staging so using one physical parenthesis does not disable its counterpart.</p><p>Corrected equation-entry symbol validation, subject to grade-level restrictions.</p></div>
-<div class="version"><h3>MathBlend v2.1.0</h3><p>Corrected equation preview to preserve turn-start free-parenthesis availability.</p></div>
-<div class="version"><h3>MathBlend v2.1.1</h3><p>Expanded free-parenthesis allowances based on the turn-start rack.</p><p>Assigned free parentheses before blank-tile substitutions.</p><p>Recognized duplicate physical parentheses in the rack.</p></div>
-<div class="version"><h3><a href="https://github.com/jeffmayes-jpg/MathBlend-Downloads/releases/tag/v2.3.3">MathBlend v2.3.3</a></h3><p>Updated free-parenthesis behavior, updated scoring, fixed pass and challenge behavior.</p></div>
-<div class="version"><h3><a href="https://github.com/jeffmayes-jpg/MathBlend-Downloads/releases/tag/2.4.3">MathBlend v2.4.3</a></h3><p>Corrected victory-sound behavior: the TaDa sound plays only when the human player is the unique winner; it does not play for a computer win or a tie. The Bingo sound continues to play when any player achieves a bingo.</p></div>
-</div>
-</section>
+  <section>
+    <div class="project">
+      <h1> <a href="https://jeffmayes-jpg.github.io/BirthPersonaReport/">BirthPersonaReport</a></h1>
+<p style="normal" style="text-indent: 40 px hanging;">Birth Persona Report is a Windows® desktop application built with VB.NET, WinForms, and .NET 10. It brings several traditional and interpretive systems together in a tabbed, person-specific report.</p>
+    </div>
+  </section>
 
-<section class="version-card">
-<h3>MathBlend v2.4.x</h3>
-<p>Updated game notifications. Added separate sounds for a bingo, scoring over 150 points in a single play, and winning.</p>
-</section>
+  <section>
+    <div class="working">
+      <h1>Clinic CaseManager</h1>
+      <p style="normal" style="text-indent: 40 px hanging;">
+A Windows multi-user desktop application for organizing clinic operations and case-related workflows across multiple clinics and providers.<br><br>
+Built with VB.NET Windows Forms, Clinic CaseManager provides a framework for managing clinic and provider information, users, patient information, cases, involved parties, and billing-related workflows. Patient and case records are not yet persisted; implementation of record storage remains in progress.<br><br>
+Key Features<br>
+<b>• Multi-Clinic Management:</b> Supports multiple clinics and providers, with clinic-specific access.<br>
+<b>• User Access Control:</b> Provides Administrator, Supervisor, Staff, and Read-Only access levels.<br>
+<b>• Patient and Case Records:</b> Patient and case information is represented in the application, but persistent storage has not yet been implemented.<br>
+<b>• Data Security:</b> Employs AES-256-GCM encryption and Windows DPAPI-protected encryption keys.<br>
+<b>• Audit Trail:</b> Provides an encrypted, sentence-form record of significant activity.<br>
+<b>• Record Persistence:</b> Patient-record and case-record persistence, including related save and integrity safeguards, remains to be implemented.<br>
+<b>• Deployment Design:</b> Intended to support shared-network and independent local installations.<br>
+<b>• Concurrent Access:</b> Multi-user workflows are part of the design; data-level concurrency protection depends on the future persistence implementation.<br>
+<b>• Scheduling:</b> Built-in integrated scheduling is per provider, not clinic, and is accessible per case.<br><br>
+Clinic CaseManager is an in-progress application framework. Its patient and case records are not yet saved to persistent storage.<br><br>
+Much more than a simple database.<br><br>
+<i>In progress</i>
+      </p>
+    </div>
+  </section>
 
-<section class="work completed">
-<h2><a href="https://jeffmayes-jpg.github.io/Swift-Simple/">Swift &amp; Simple – A minimalistic, classless TTRPG</a></h2>
-<p>Provided in both LibreOffice and Microsoft 365 formats, Swift &amp; Simple is a tabletop role-playing game with a medieval flair.</p>
-<p>DPDR is provided as a separate download. Monster Selector is included with Swift &amp; Simple. Neither is required to play the game.</p>
-</section>
+  <section>
+    <div class="project">
+      <h1> <a href="https://github.com/jeffmayes-jpg/DPDR-Downloads/releases/download/v1.0.0/DPDR.exe">DPDR</a> Definitve Polyhedral Dice Roller</h1>
+      <p style="normal" style="text-indent: 40 px hanging;">
+      A program to simulate polyhedral dice-rolling.
+      </p>
+    </div>
+  </section>
 
-<section class="work">
-<h2>TTI <span class="status">In progress</span></h2>
-<p>An attempt to reproduce human speech by digital representation of musical instruments.</p>
-</section>
+  <section>
+    <div class="project">
+      <h1> <a href="https://jeffmayes-jpg.github.io/DragonSlot/">Dragon Slot</a></h1>
+      <p style="normal" style="text-indent: 40 px hanging;">
+      	A five-reel, dragon-themed virtual slot machine for Windows, featuring customizable payouts, 
+	animated bonus gameplay, fantasy artwork, and immersive audio.
+      </p>
+    </div>
+  </section>
 
-<section class="work">
-<h2>WordBlend <span class="status">In progress</span></h2>
-<p>A word game inspired by Blend, with school-grade selectable levels.</p>
-<p>An educational word game, with school-grade selectable levels.</p>
-</section>
+  <section>
+    <div class="working">
+      <h1>Dragon Slot v1.x</h1>
+      <p style="normal" style="text-indent: 40 px hanging;">
+      Updated grapics and payout<br><br>
+      <i>In progress</i>
+      </p>
+    </div>
+  </section>
 
-<section class="work completed">
-<h2><a href="https://jeffmayes-jpg.github.io/Your-Eyes/">Your Eyes</a></h2>
-<p>A simple country-music song, written as a teen experiencing first love.</p>
-<p>Version 1: Original arrangement. Version 2: Revised arrangement with a spoken closing and female wordless vocalizations.</p>
-</section>
+  <section>
+    <div class="project">
+      <h1>MathBlend</h1>
+      <p style="normal" style="text-indent: 40 px hanging;">
+      An educational mathematical word-game, designed to teach and practice arithmetic through play.<br><br>
+      <span style="padding-left: 30px;">MathBlend v1.1.3<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Gameplay improvements, including an option for an expanded board.<br><br>
+      <span style="padding-left: 30px;">MathBlend v1.1.5<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Added tile highlighting for blanks and tiles used while typing.<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Added Save/Load capability to interrupt and resume games.<br><br>
+      <span style="padding-left: 30px;">MathBlend v1.1.6<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Corrected player setup.<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Updated equation-entry behavior.<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Updated free-parenthesis behavior.<br><br>
+      <span style="padding-left: 30px;">MathBlend v2.0.0<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Updated premium-square scoring so each square applies only on its first use.<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Restored premium squares when a successful challenge reverses a play.<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Corrected parenthesis staging so using one physical parenthesis does not disable its ounterpart.<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Corrected equation-entry symbol validation, subject to grade-level restrictions.<br><br>
+      <span style="padding-left: 30px;">MathBlend v2.1.0<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Corrected equation preview to preserve turn-start free-parenthesis availability.<br><br>
+      <span style="padding-left: 30px;">MathBlend v2.1.1<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Expanded free-parenthesis allowances based on the turn-start rack.<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Assigned free parentheses before blank-tile substitutions.<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Recognized duplicate physical parentheses in the rack.<br><br>
+      <span style="padding-left: 30px;">MathBlend v2.3.3<br>
+      <span style="padding-left: 30px;"><span style="padding-left: 30px;">
+      Updated free parentheses behavior, updated scoring, fixed pass and challenge behavior.<br>
+      <div class="version">
+      <a href="https://jeffmayes-jpg.github.io/MathBlend-Downloads/">MathBlend v2.4.3</a>
+    <p style="normal"><span style="hanging: 30px;"><span style="padding-left: 30px;">
+    Corrected victory-sound behavior: TaDa plays only for a unique human win, not for a computer win or a tie. Bingo sound remains active for any player's<br>
+      <span style="padding-left: 30px;">bingo.
+    </div>
+      </p>
+    </div>
+  </section>
 
-<section class="work completed">
-<h2>Riddles &amp; Puzzles <a class="email-link" style="display:inline-block;margin:0 0 0 1.5rem" href="mailto:jeff.mayes@gmail.com">Email Me</a></h2>
-<div class="version"><p>I take one and add one, yet the result is three. I haven't changed the rules of mathematics. How can this be?</p></div>
-<div class="version">
-<p>I am an even number of things, but also odd. I am not 2.<br>To some I have value, to others none.<br>What am I?</p>
-</div>
-<div class="version">
-<p>Never changing, always different,<br>My beat stays steady, my circumstances never repeat,<br>To some I am priceless, yet I have no monetary value,<br>What am I?</p>
-</div>
-<div class="version">
-<p>There are 30 cows in a field,<br>20 ate chicken.<br>How many did not?</p>
-</div>
-<div class="version">
-<p>Two sons are born to the same parents on the exact same date. Yet, they are not twins. How?</p>
-</div>
-<div class="version">
-<p>Multiple am I, yet singuler;<br>To you I belong, yet others us me more.<br>What am I?</p>
-</div>
-</section>
+  <section>
+    <div class="working">
+      <h1>MathBlend 2.4.x</h1>
+      <p style="normal" style="text-indent: 40 px hanging;">
+      Updated game notifications<br>
+      Added separate sounds for a bingo, scoring over 150 points in a single play, and winning.<br><br>
+      <i>In progress</i>
+      </p>
+    </div>
+  </section>
 
-<section class="work completed">
-<h2><a href="https://jeffmayes-jpg.github.io/5e_Monsters/">5E Monsters</a></h2>
-<ul class="subworks"><li>Abyssal Uber Dragon</li><li>Archdragons</li><li>Goroth</li><li><a href="https://jeffmayes-jpg.github.io/5e_Monsters/#trihelical">Trihelical Creature</a></li><li>Uber Dragon</li></ul>
-</section>
-</main>
-<footer>My Works</footer>
+  <section>
+    <div class="project">
+      <h1> <a href="https://jeffmayes-jpg.github.io/Swift-Simple/">Swift & Simple</a> – A minimalistic, classless TTRPG.</h1>
+      <p style="normal" style="text-indent: 40 px hanging;">
+      Provided both in LibreOffice and Microsoft 365 formats, Swift & Simple is a tabletop role-playing game with a medieval flair.<br><br>
+      <b>DPDR</b> is provided as a separate download. <b>Monster Selector</b> is included with <b>Swift & 
+Simple</b>. Neither is required to play the game.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="working">
+      <h1>TTI</h1>
+      <p style="normal" style="text-indent: 40 px hanging;">
+     An attempt to blend human speech with musical instruments, having the instruments speak.<br><br>
+      <i>In progress</i>
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="working">
+      <h1>WordBlend</h1>
+      <p style="normal" style="text-indent: 40 px hanging;">
+     An educational word game, with school-grade selectable levels.<br><br>
+      <i>In progress</i>
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="writing">
+      <h1>Riddles & Puzzles</h1>
+      <p style="normal" style="text-indent: 40 px hanging;">
+      I take one and add one, yet the result is three. I haven't changed the rules of mathematics. How can 
+      this be?<br><br>
+
+      I am an even number of things, but also odd. I am not 2.<br>
+      To some I have value, to others none.<br>
+      What am I?<br><br>
+
+      Never changing, always different,<br>
+      My beat stays steady, my circumstances never repeat,<br>
+      To some I am priceless, yet I have no monetary value,<br>
+      What am I?><br><br>
+
+      There are 30 cows in a field,<br>
+      20 ate chicken.<br>
+      How many did not?<br><br>
+      Two sons are born to the same parents on the exact same date. Yet, they are not twins. How?<br><br>
+
+      Multiple am I, yet singuler;<br>
+      To you I belong, yet others us me more.<br>
+      What am I?
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="music">
+      <h1><a href="https://jeffmayes-jpg.github.io/Your-Eyes/">Your Eyes</a></h1>
+      <p style="normal" style="text-indent: 40 px hanging;">
+      A simple country-music song, written as a teen experiencing first love.<br>
+      <b>Version 1:</b> Original arrangement. <b>Version 2:</b> Revised arrangement with a spoken closing and female
+      wordless vocalizations.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="writing">
+      <h1><a href="https://jeffmayes-jpg.github.io/5e_Monsters/">5E Monsters</a> Homebrew Monsters</h1>
+      <p style="normal" style="text-indent: 40 px hanging;">
+      Abyssal Uber Dragon<br><br>
+      Archdragon<br><br>
+      Goroth<br><br>
+      Trihelical Creature<br><br>
+      Uber Dragon
+      </p>
+    </div>
+  </section>
+
+
 </body>
 </html>
